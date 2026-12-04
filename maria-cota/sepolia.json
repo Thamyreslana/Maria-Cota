@@ -1,0 +1,88 @@
+{
+ "rede": 11155111,
+ "contrato": "0xA2A558feA9997Cc38753153C8cE3221E1Ac6C0dE",
+ "blocoInicial": 12266424,
+ "administrador": "0x12fe98902360e4B6F5570353f495D5172bCe52Fa",
+ "carteiras": {
+  "maria": "0xBdfE2587FfD06CC5646424C806807213a061b0d8",
+  "beto": "0xB7Be1a25ea569b001C627f5Fe0022aE823118220",
+  "cris": "0xBc20A972a6cBB2021ab8505B7580844725E841BD",
+  "outra": "0x4BFf2Bb4D61447118e5Bcbe41D0B95b91e9B2ac1",
+  "vazia": "0x0c13Fb15911E60a023E2a402798df6203f8B6838"
+ },
+ "saldosFinais": {
+  "maria": "1.5",
+  "beto": "1.0",
+  "cris": "4.0",
+  "outra": "2.0",
+  "vazia": "0.0"
+ },
+ "transacoes": [
+  {
+   "passo": "publicar o contrato",
+   "tx": "0xe997a9db1aa424e9c9aa594117ab4a547b3977a0565cb7dfd379e68ab33d4842",
+   "bloco": 12266424,
+   "status": "aprovada"
+  },
+  {
+   "passo": "Emissão em lote: 3 cotas para Maria e 5 para Cris (mesmo bloco)",
+   "tx": "0x4bf2b2f2507a3300bddb9242999291abb7eaa8d3899aa2f9a8979a91a835a7a7",
+   "bloco": 12266426,
+   "status": "aprovada"
+  },
+  {
+   "passo": "ETH de teste para o gás de maria",
+   "tx": "0x7c203e76721632ea0489bd4280a82e8493007606dd576e50a939fe4a82bb80d8",
+   "bloco": 12266428,
+   "status": "aprovada"
+  },
+  {
+   "passo": "ETH de teste para o gás de cris",
+   "tx": "0xf370ce0c4f25c5f7966c1ec4f2f1057a3aaf6e9dea50f895260be68961fff9be",
+   "bloco": 12266432,
+   "status": "aprovada"
+  },
+  {
+   "passo": "Bloqueio de 1 cota da Maria, com o motivo em branco",
+   "tx": "0x23fa578e3184edc9c7105409dfac3142a5b00ffdace6467762de1308f602ec22",
+   "bloco": 12266434,
+   "status": "aprovada"
+  },
+  {
+   "passo": "Maria tenta enviar 3 cotas ao Beto: o contrato recusa",
+   "tx": "0x71b9613a04bd944ca289e4269740008ddcd575ee3f8148e89c59958027f508da",
+   "bloco": 12266437,
+   "status": "aprovada"
+  },
+  {
+   "passo": "Desbloqueio de 1 cota da Maria",
+   "tx": "0xf1226e7983acf3230dc8f282d4edf404acdf752ef871cd90446a1fd4a9685b9c",
+   "bloco": 12266439,
+   "status": "aprovada"
+  },
+  {
+   "passo": "Maria envia 1,5 cota ao Beto",
+   "tx": "0xf4e4ec4ab5e05038154233b9a94c16810010dc11f83e42f8c4acbad23a8d972b",
+   "bloco": 12266441,
+   "status": "aprovada"
+  },
+  {
+   "passo": "Resgate de 0,5 cota do Beto, sem valor pago informado",
+   "tx": "0x0d6fd2ca1ff4c62fc2dfaa2480aff2777c2acce4288bb915cf4fa9ca08aabc6d",
+   "bloco": 12266443,
+   "status": "aprovada"
+  },
+  {
+   "passo": "Cris envia 2 cotas para outra carteira",
+   "tx": "0xb28f5eaced2eedb451c4c7ec2e47fbf82637dd75617f1e29dc576995979eac9c",
+   "bloco": 12266445,
+   "status": "aprovada"
+  },
+  {
+   "passo": "Defeito de propósito: saldo da Cris vira 4 sem nenhum evento",
+   "tx": "0x110885c5603432d782e45c23965acea9d9705878d7431ed8475edd73eec0042e",
+   "bloco": 12266447,
+   "status": "aprovada"
+  }
+ ]
+}
