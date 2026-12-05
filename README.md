@@ -6,7 +6,7 @@ Um site que **lê uma carteira e conta, em português simples, o que aconteceu c
 
 Projeto feito para o **Desafio 05 do Hacklab Glina 2026**, no nível **Médio**: os dados vêm de um contrato de cotas publicado de verdade na rede de teste **Sepolia**. Quem ainda não conhece os termos tem um **"Entenda os termos"** opcional, que explica tudo com a comparação de um bolo.
 
-**Ver o site:** `https://SEU-USUARIO.github.io/maria-cota/` (troque SEU-USUARIO pelo seu nome de usuário depois de ativar o GitHub Pages)
+**Ver o site:** `https://thamyreslana.github.io/maria-cota/` 
 
 ## O desafio
 
@@ -258,7 +258,7 @@ O código deste projeto (site, contrato, testes e scripts) é de autoria da equi
 
 1. No repositório, abra **Settings** e depois **Pages**.
 2. Em **Branch**, escolha `main` e a pasta `/ (root)`, e toque em **Save**.
-3. Espere 1 ou 2 minutos e recarregue a página: aparece o endereço do site, no formato `https://SEU-USUARIO.github.io/maria-cota/`.
+3. Espere 1 ou 2 minutos e recarregue a página: aparece o endereço do site, no formato `https://thamyreslana.github.io/maria-cota/`.
 
 ## Como o projeto foi feito (e como as IAs ajudaram)
 
