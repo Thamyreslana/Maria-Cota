@@ -8,6 +8,9 @@ Projeto feito para o **Desafio 05 do Hacklab Glina 2026**, no nível **Médio**:
 
 **Ver o site:** `https://thamyreslana.github.io/maria-cota/` 
 
+**Ver o vídeo:** `https://youtu.be/NNTKlLLRmX0` 
+
+
 **Ver os slides:** `https://drive.google.com/file/d/1SG7TAkBIdaDeDEOTO8HEp-4rmWJeCS9h/view?usp=drive_link` 
 
 ## O desafio
@@ -268,7 +271,7 @@ O Maria Cota foi feito em conversa com inteligências artificiais, mas **as idei
 
 **As ferramentas**
 
-- **Claude (Anthropic)**: montou a primeira versão do site, aplicou as mudanças que eu pedia, desenhou as opções de logo, revisou o site contra o enunciado do desafio e preparou o roteiro do teste e o formulário.
+- **Claude (Anthropic)**: montou a primeira versão do site, aplicou as mudanças que eu pedia, desenhou as opções de logo, revisou o site contra o enunciado do desafio e preparou o roteiro do teste e o formulário e a edição de vídeo.
 - **Lovable**: usei para o rascunho inicial do protótipo. Ele ajudou a dar a primeira forma à ideia, mas confundiu alguns conceitos do desafio, e por isso o site foi refeito a partir daí.
 - **Gemini (Google)**: usei para editar o HTML por conta própria. A versão que saiu daí virou a base do projeto.
 
