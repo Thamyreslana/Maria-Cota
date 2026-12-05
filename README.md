@@ -301,6 +301,6 @@ O Maria Cota foi feito em conversa com inteligências artificiais, mas **as idei
 
 ## Créditos
 
-Feito por Lana para o Hacklab Glina 2026, com a ajuda de IAs como descrito acima. A personagem Lina é a guia do Hacklab Glina.
+Feito por Thamyres Lana para o Hacklab Glina 2026, com a ajuda de IAs como descrito acima. A personagem Lina é a guia do Hacklab Glina.
 
 Este site é educativo e não é recomendação de investimento.
