@@ -8,6 +8,8 @@ Projeto feito para o **Desafio 05 do Hacklab Glina 2026**, no nível **Médio**:
 
 **Ver o site:** `https://thamyreslana.github.io/maria-cota/` 
 
+**Ver os slides:** `https://drive.google.com/file/d/1SG7TAkBIdaDeDEOTO8HEp-4rmWJeCS9h/view?usp=drive_link` 
+
 ## O desafio
 
 A promessa da tokenização é poder conferir por conta própria o que aconteceu com o seu ativo. Mas um explorador de blocos mostra hashes, endereços e códigos que quem não é técnico não consegue ler. O desafio pede a página **"verifique sua cota"**: a pessoa informa uma carteira e recebe uma linha do tempo, em linguagem humana, do que aconteceu com as cotas dela, sem perder a ligação com a evidência original.
